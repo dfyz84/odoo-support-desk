@@ -1,0 +1,30 @@
+<odoo>
+    <record id="seq_support_ticket" model="ir.sequence">
+        <field name="name">Обращения службы поддержки</field>
+        <field name="code">edu.support.ticket</field>
+        <field name="prefix">HD-</field>
+        <field name="padding">4</field>
+        <field name="company_id" eval="False"/>
+    </record>
+
+    <record id="category_software" model="edu.support.category">
+        <field name="name">Программное обеспечение</field>
+        <field name="code">SOFT</field>
+        <field name="description">Ошибки и вопросы по работе программ</field>
+    </record>
+    <record id="category_hardware" model="edu.support.category">
+        <field name="name">Оборудование</field>
+        <field name="code">HW</field>
+        <field name="description">Компьютеры, печать, периферия</field>
+    </record>
+    <record id="category_network" model="edu.support.category">
+        <field name="name">Сеть и интернет</field>
+        <field name="code">NET</field>
+        <field name="description">Подключение к сети, VPN, почта</field>
+    </record>
+    <record id="category_access" model="edu.support.category">
+        <field name="name">Учётные записи</field>
+        <field name="code">ACC</field>
+        <field name="description">Доступы, пароли, права</field>
+    </record>
+</odoo>

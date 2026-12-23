@@ -1,0 +1,30 @@
+<odoo>
+    <record id="group_support_user" model="res.groups">
+        <field name="name">Служба поддержки: Заявитель</field>
+    </record>
+    <record id="group_support_engineer" model="res.groups">
+        <field name="name">Служба поддержки: Специалист</field>
+    </record>
+    <record id="group_support_manager" model="res.groups">
+        <field name="name">Служба поддержки: Руководитель</field>
+    </record>
+
+    <record id="rule_ticket_reporter" model="ir.rule">
+        <field name="name">Свои обращения</field>
+        <field name="model_id" ref="model_edu_support_ticket"/>
+        <field name="domain_force">[('reporter_id', '=', user.id)]</field>
+        <field name="groups" eval="[(4, ref('group_support_user'))]"/>
+    </record>
+    <record id="rule_ticket_engineer" model="ir.rule">
+        <field name="name">Назначенные и свободные обращения</field>
+        <field name="model_id" ref="model_edu_support_ticket"/>
+        <field name="domain_force">['|', ('engineer_id', '=', user.id), ('engineer_id', '=', False)]</field>
+        <field name="groups" eval="[(4, ref('group_support_engineer'))]"/>
+    </record>
+    <record id="rule_ticket_manager" model="ir.rule">
+        <field name="name">Все обращения (руководитель)</field>
+        <field name="model_id" ref="model_edu_support_ticket"/>
+        <field name="domain_force">[(1, '=', 1)]</field>
+        <field name="groups" eval="[(4, ref('group_support_manager'))]"/>
+    </record>
+</odoo>

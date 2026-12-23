@@ -1,0 +1,9 @@
+<odoo>
+    <menuitem id="menu_support_root" name="Служба поддержки"
+        groups="group_support_user,group_support_engineer,group_support_manager"
+        sequence="20"/>
+    <menuitem id="menu_support_tickets" name="Обращения"
+        parent="menu_support_root" action="action_tickets" sequence="10"/>
+    <menuitem id="menu_support_categories" name="Категории"
+        parent="menu_support_root" action="action_categories" sequence="20"/>
+</odoo>

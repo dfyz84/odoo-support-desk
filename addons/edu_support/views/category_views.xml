@@ -1,0 +1,38 @@
+<odoo>
+<record id="view_category_list" model="ir.ui.view">
+    <field name="name">support.category.list</field>
+    <field name="model">edu.support.category</field>
+    <field name="arch" type="xml">
+        <list>
+            <field name="name"/>
+            <field name="code"/>
+            <field name="active"/>
+        </list>
+    </field>
+</record>
+
+<record id="view_category_form" model="ir.ui.view">
+    <field name="name">support.category.form</field>
+    <field name="model">edu.support.category</field>
+    <field name="arch" type="xml">
+        <form string="Категория обращения">
+            <sheet>
+                <group>
+                    <field name="name"/>
+                    <field name="code"/>
+                    <field name="active"/>
+                </group>
+                <group string="Описание">
+                    <field name="description"/>
+                </group>
+            </sheet>
+        </form>
+    </field>
+</record>
+
+<record id="action_categories" model="ir.actions.act_window">
+    <field name="name">Категории</field>
+    <field name="res_model">edu.support.category</field>
+    <field name="view_mode">list,form</field>
+</record>
+</odoo>

@@ -1,0 +1,7 @@
+id,name,model_id:id,group_id:id,perm_read,perm_write,perm_create,perm_unlink
+access_ticket_user,ticket.user,model_edu_support_ticket,group_support_user,1,1,1,0
+access_ticket_engineer,ticket.engineer,model_edu_support_ticket,group_support_engineer,1,1,1,0
+access_ticket_manager,ticket.manager,model_edu_support_ticket,group_support_manager,1,1,1,1
+access_category_user,category.user,model_edu_support_category,group_support_user,1,0,0,0
+access_category_engineer,category.engineer,model_edu_support_category,group_support_engineer,1,0,0,0
+access_category_manager,category.manager,model_edu_support_category,group_support_manager,1,1,1,1
